@@ -233,6 +233,225 @@ Kernel-rt is back and now, the NVidia driver compiles fine with this kernel !
 	
     <img src="images/open_riff_box.png" alt="open-riff-box screenshot" style="max-width: 50%;">	
 
+  * atomik-rack
+  
+    <https://github.com/atomikfactory/atomik-rack>
+	
+    A modular DAW written in Rust
+	
+    <img src="images/atomik-rack.png" alt="atomik-rack screenshot" style="max-width: 50%;">	
+
+  * boucle-en-scene
+  
+    <https://boucle-en-scene.fr>
+	
+    A MIDI and audio loop launcher, for live performance or practice
+	
+    <img src="images/boucle-en-scene.png" alt="boucle-en-scene screenshot" style="max-width: 50%;">	
+
+  * grm_guitar
+  
+    <https://github.com/innermost47/grm-guitar-vst>
+	
+    A physically modelled acoustic guitar as a free VST3 / standalone plugin: every string, pick, palm, finger, body and room is a GRM network solved in C++, with a guitar roll that writes notes string by string
+	
+    <img src="images/grm-guitar.png" alt="grm_guitar screenshot" style="max-width: 50%;">	
+
+  * kabesalat
+  
+    <https://github.com/ssalentin/kabelsalat>
+	
+    Live audio/MIDI wiring, alive — an AUM-style plugin host for Linux with animated cables
+	
+    <img src="images/kabelsalat.png" alt="kabelsalat screenshot" style="max-width: 50%;">	
+
+  * lynx-share
+  
+    <https://github.com/Ka1-S/LYNX-SHARE>
+	
+    Lightweight open-source DAW with the FL Studio workflow: Channel Rack, Piano Roll, Playlist, Mixer and .flp import
+	
+    <img src="images/lynx-share.png" alt="lynx-share screenshot" style="max-width: 50%;">	
+
+  * qjams
+  
+    <https://github.com/robw-nl/QJams>
+	
+    Musician 12-track audio&video recording&jam DAW
+	
+    <img src="images/qjams.png" alt="qjams screenshot" style="max-width: 50%;">	
+
+### News for november 2026
+* new packages
+  * ansiedad-rust 0.0.1-3
+  * atomik-rack 0.5.0-1
+  * boucle-en-scene 0.6-4
+  * grm_guitar 0.4.1-1
+  * kabelsalat 0.4.0-1
+  * lynx-share 0.1.32-2
+  * qjams 1.0.2-1
+  * sstv-rust 1.2.0-1
+  
+* updated packages
+  * BespokeSynth-weekly 1.3.10-46
+  * JUCE 9.0.6-10
+  * JUCE7 7.0.14-11
+  * JUCE8 8.0.17-10
+  * LMTR 0.4.6-1
+  * a2core 0.4.0-2
+  * airwin2rack 1:1.0.0-1
+  * airwindows 0.0.1-123
+  * ams-lv2 1.2.2-4
+  * amsynth-mao 2.0.1-1
+  * boreas 0.2.0-1
+  * bytebeat 1.3.0-2
+  * ca-72 0.3.2-1
+  * cagire 0.2.7-1
+  * cetone-synth 1.1.0-1
+  * cetone-synth-light 1.2.0-1
+  * cetone033-synth 1.1.0-1
+  * chataigne 1.10.5-1
+  * chuck 1.5.5.9-3
+  * classicreverb-re02 1.2.0-1
+  * classicreverb-re03 1.2.0-1
+  * classicreverb-re04 1.2.1-1
+  * cmajor 1.0.3314-1
+  * dexed 1.1.1-4
+  * drumlabooh 14.2.0-2
+  * drumrox-kits 7.0.1-7
+  * faderframe 0.47.0-1
+  * fasttracker2 2.30-3
+  * faustlive 2.5.22-2
+  * firefly-synth-2 2.1.7-1
+  * floe 2.0.8-2
+  * fluida 0.9.6-1
+  * fmit 1.4.7-1
+  * fsvr 0.8.5-1
+  * gearmulator 2.2.28-1
+  * geonkick 3.9.1-2
+  * hydra-rust 0.0.1-28
+  * ibniz-rust 1.0.5-1
+  * infinite 2.1.0-4
+  * jamulus 3.12.6-8
+  * jc303 0.14.1-3
+  * kholorsstation 1.29.0-1
+  * kmidimon 1.4.2-1
+  * leiningen 2.13.1-1
+  * lesynth-fourier 1.5.0-1
+  * libdiginet 0.1.9-1
+  * libmackie 0.1.2-1
+  * libreac 1.10.0-1
+  * libsurface 0.2.3-1
+  * lmms-mao-weekly 1.2.99-58
+  * lsp-plugins 1.2.37-1
+  * luna-co-software 0.0.1-17
+  * luppolo 1:0.3.1-1
+  * mango 0.2.1-1
+  * maolan 0.4.2-1
+  * maolan-plugins 0.1.4-1
+  * minaton-xt 1.2.0-1
+  * miniaudicle 1.5.5.9-3
+  * ml7 0.6.1-1
+  * mod-host 0.10.6.f14a230-14
+  * mtrak 0.9.0-1
+  * mx44-rust 1.0.1-1
+  * nebula-de-esser 3.4.0-1
+  * nodebox 3.2.0-2
+  * noise-repellent 0.4.2-6
+  * non-mixer-xt 2.0.17-4
+  * noteahead 13.0.0-1
+  * omx-contract 3.9.1-1
+  * openwurli 0.9.1-1
+  * padthv1 1.5.2-4
+  * polyphone 2.7.3-4
+  * processing 4.5.8-3
+  * protracker2 1.94-4
+  * python-leggio 0.4.4-1
+  * qlcplus 5.3.1-1
+  * qpitch 2.1-1
+  * qtractor-mao 1.7.0-2
+  * qutecsound 7.4.8-3
+  * rack-v2-APLab-UTILITY 2.0.0-2
+  * rack-v2-Aluminium 2.3.2-2
+  * rack-v2-AmbientModules 2.5.3-2
+  * rack-v2-AmetistaWaves 2.0.0-2
+  * rack-v2-Animatek 2.5.11-2
+  * rack-v2-ArhythmeticUnits-Fourier 2.3.0-2
+  * rack-v2-Autodafe 2.0.6-2
+  * rack-v2-BCNmodular 2.4.0-2
+  * rack-v2-BasicHumanTastes 2.0.1-2
+  * rack-v2-Bidoo 2.7.13-2
+  * rack-v2-Bruer 2.0.4-2
+  * rack-v2-CVfunk 2.0.55-2
+  * rack-v2-ChooChoo 2.0.4-2
+  * rack-v2-ChordChemist 2.0.4-2
+  * rack-v2-Coal_Dynamics 2.8.3-2
+  * rack-v2-ComingInSecond 2.4.0-2
+  * rack-v2-DanTSynth 2.0.3-2
+  * rack-v2-Dead-Air 2.0.1-2
+  * rack-v2-DreamerDevelopment 2.1.3-2
+  * rack-v2-DreamerHelp 2.1.2-2
+  * rack-v2-FightingPint 2.0.2-2
+  * rack-v2-FilthAssembly 2.2.1-2
+  * rack-v2-Fourfold 2.7.1-2
+  * rack-v2-HemiolaAudio 2.1.0-2
+  * rack-v2-HolonicSystems-Free 2.0.9-2
+  * rack-v2-JW-Modules 2.0.46-2
+  * rack-v2-Jezric 2.0.0-2
+  * rack-v2-KansuAudio 2.0.2-2
+  * rack-v2-LOGinstruments 2.0.6-2
+  * rack-v2-Leviathan 2.14.1-2
+  * rack-v2-Liminal_Intent 2.1.0-2
+  * rack-v2-LjomiSystems 2.1.0-2
+  * rack-v2-Moffenzeef 2.7.1-2
+  * rack-v2-Nauta 2.0.0-2
+  * rack-v2-NegativeDamage 2.4.0-2
+  * rack-v2-OV 2.0.4-2
+  * rack-v2-PaxBonkers 2.5.0-2
+  * rack-v2-PlanBStudio 2.3.0-2
+  * rack-v2-RareBreeds_Orbits 2.1.0-2
+  * rack-v2-RobotBoy 2.5.1-2
+  * rack-v2-STJ 2.13.2-2
+  * rack-v2-SignalFunctionSet 2.27.1-2
+  * rack-v2-SilenceTouch 2.1.2-2
+  * rack-v2-Sparrows 2.2.0-2
+  * rack-v2-StochasticTelegraph 2.0.30-2
+  * rack-v2-SynTHBloK 2.2.0-2
+  * rack-v2-TJBAudio 2.1.0-2
+  * rack-v2-Tessera 2.1.1-2
+  * rack-v2-Vulcanometry 2.1.0-2
+  * rack-v2-W72 2.11.2-2
+  * rack-v2-Wireworks 2.0.0-2
+  * rack-v2-XtremeSounds 2.2.18-2
+  * rack-v2-coastal 2.0.2-2
+  * rack-v2-forsitan 2.17.4-2
+  * rack-v2-gotnosoft 2.0.3-2
+  * rack-v2-kocmoc 2.1.0-2
+  * rack-v2-voidbot 2.0.0-2
+  * rack-v2-wildergarden 2.2.1-2
+  * rasgo-modular 0.1.15-1
+  * ratatouille 0.9.12-1
+  * rustick 0.4.1-1
+  * rustortion 0.3.1-1
+  * satordist2 0.9.0-1
+  * schismtracker 20261102-2
+  * seq192 1.10.0-1
+  * simple106 1.1.5-1
+  * sitar 0.5.1-1
+  * songrec 0.8.3-2
+  * soundcraft 0.21.0-1
+  * stagerig 0.1.123-1
+  * stochas 1.4.0-5
+  * stompbox 0.3.0-1
+  * stompboxui 0.3.0-3
+  * vimix 0.9.3-1
+  * vmpc 0.9.21-1
+  * xjadeo 0.8.15-6
+  * ysfx-rejj 2.4.0-2
+  * zestbay 1.2.13-1
+  * zl-equalizer 1.4.2-2
+  * zl-split 0.4.0-1
+
 ### News for october 2026
 * new packages
   * bytebeat 1.2.1-1
