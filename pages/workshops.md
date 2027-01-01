@@ -25,6 +25,7 @@ A new approach to Modular synth: BespokeSynth | [PDF](../workshop/audio/BespokeS
 Setting a sound with Guitarix | [PDF](../workshop/audio/GuitarEffectChain.pdf), [ODP](../workshop/audio/GuitarEffectChain.odp)
 Using rakarrack-plus | [PDF](../workshop/audio/rakarrack.pdf), [ODP](../workshop/audio/rakarrack.odp)
 Some information about Audinux | [PDF](../workshop/audio/AudinuxPresentation.pdf), [ODP](../workshop/audio/AudinuxPresentation.odp)
+Using Hydra | [PDF](../workshop/audio/Hydra.pdf), [ODP](../workshop/audio/Hydra.odp)
 
 And some various files on some interest for Audio and Linux: [ZIP](../workshop/audio/Divers.zip)
 * decouverte_du_noyau_gnu_linux.pdf
